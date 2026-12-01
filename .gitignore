@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .env
 .DS_Store
+.recon/
+frontend/dist/
+frontend/node_modules/
